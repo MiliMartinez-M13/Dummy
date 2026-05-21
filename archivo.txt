@@ -1,0 +1,1 @@
+Use rm para borrar el txt y use echo dirigido por > para crear otro txt
